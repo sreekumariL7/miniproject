@@ -1,0 +1,50 @@
+timestamp,type,input,prediction
+89.0,7.0,90.0,Alert 🚨,45.0,2025-04-29 19:14:07,Vital Sign,
+,,,Dengue,,2025-04-29 19:14:22,Symptom Check,"['itching', 'chills', 'joint_pain']"
+,,,Allergy,,2025-04-29 19:15:23,Symptom Check,"['itching', 'shivering']"
+89.0,7.0,90.0,Alert 🚨,45.0,2025-04-29 19:14:07,Vital Sign,
+,,,Dengue,,2025-04-29 19:14:22,Symptom Check,"['itching', 'chills', 'joint_pain']"
+,,,Allergy,,2025-04-29 19:15:23,Symptom Check,"['itching', 'shivering']"
+,,,Acne,,2025-04-29 19:15:56,Symptom Check,['skin_rash']
+Vital Sign,76.0,89.0,90,23,Alert 🚨,2025-04-29 19:22:44
+23.0,76.0,89.0,Alert 🚨,90.0,2025-04-29 19:22:44,Vital Sign,
+,,,Allergy,,2025-04-29 19:22:56,Symptom Check,"['itching', 'continuous_sneezing', 'shivering']"
+Vital Sign,67.0,89.0,90,23,Alert 🚨,2025-04-29 19:23:54
+Symptom Check,"['itching', 'continuous_sneezing']",Allergy,2025-04-29 19:24:22
+Vital Sign,45.0,89.0,67,45,Alert 🚨,2025-04-29 19:25:30
+45.0,45.0,89.0,Alert 🚨,67.0,2025-04-29 19:25:30,Vital Sign,
+,,,Allergy,,2025-04-29 19:25:41,Symptom Check,"['itching', 'shivering', 'joint_pain']"
+Vital Sign,87.0,90.0,34,23,Alert 🚨,2025-04-30 14:46:21
+Vital Sign,87.0,90.0,34,23,Alert 🚨,2025-04-30 14:46:33
+23.0,87.0,90.0,Alert 🚨,34.0,2025-04-30 14:46:33,Vital Sign,
+,,,Fungal infection,,2025-04-30 14:46:44,Symptom Check,"['skin_rash', 'nodal_skin_eruptions', 'joint_pain']"
+Vital Sign,67.0,78.0,90,23,Alert 🚨,2025-04-30 15:24:36
+23.0,67.0,78.0,Alert 🚨,90.0,2025-04-30 15:24:36,Vital Sign,
+,,,Chronic cholestasis,,2025-04-30 15:25:17,Symptom Check,"['itching', 'chills']"
+Symptom Check,"['itching', 'continuous_sneezing']",Allergy,2025-04-30 15:30:05
+Symptom Check,"['itching', 'continuous_sneezing', 'shivering']",Allergy,2025-05-01 15:14:11
+Vital Sign,78.0,90.0,45,56,Alert 🚨,2025-05-01 15:14:27
+56.0,78.0,90.0,Alert 🚨,45.0,2025-05-01 15:14:27,Vital Sign,
+,,,Fungal infection,,2025-05-01 15:14:48,Symptom Check,"['itching', 'nodal_skin_eruptions']"
+Vital Sign,67.0,89.0,45,45,Alert 🚨,2025-05-01 15:15:11
+45.0,67.0,89.0,Alert 🚨,45.0,2025-05-01 15:15:11,Vital Sign,
+,,,Allergy,,2025-05-01 15:15:25,Symptom Check,"['itching', 'continuous_sneezing']"
+Vital Sign,89.0,90.0,34,12,Alert 🚨,2025-05-01 15:15:45
+12.0,89.0,90.0,Alert 🚨,34.0,2025-05-01 15:15:45,Vital Sign,
+,,,Allergy,,2025-05-01 15:15:57,Symptom Check,"['itching', 'shivering']"
+Vital Sign,78.0,90.0,89,56,Alert 🚨,2025-05-01 15:21:18
+56.0,78.0,90.0,Alert 🚨,89.0,2025-05-01 15:21:18,Vital Sign,
+,,,Fungal infection,,2025-05-01 15:21:27,Symptom Check,"['itching', 'nodal_skin_eruptions', 'shivering']"
+Symptom Check,"['skin_rash', 'shivering', 'chills', 'acidity']",Allergy,2025-05-01 15:36:00
+Allergy,"['skin_rash', 'shivering', 'chills', 'acidity']",2025-05-01 15:36:00,Symptom Check
+GERD,"['stomach_pain', 'acidity']",2025-05-01 15:49:20,Symptom Check
+Vital Sign,80.0,86.0,87,32,Alert 🚨,2025-05-02 11:08:06
+Vital Sign,76.0,33.0,67,87,Alert 🚨,2025-05-02 11:09:03
+87.0,76.0,33.0,Alert 🚨,67.0,2025-05-02 11:09:03,Vital Sign,
+,,,Fungal infection,,2025-05-02 11:09:21,Symptom Check,"['itching', 'skin_rash']"
+Vital Sign,56.0,78.0,90,34,Alert 🚨,2025-05-02 11:32:10
+34.0,56.0,78.0,Alert 🚨,90.0,2025-05-02 11:32:10,Vital Sign,
+,,,Allergy,,2025-05-02 11:32:30,Symptom Check,"['skin_rash', 'shivering']"
+34.0,56.0,78.0,Alert 🚨,90.0,2025-05-02 11:32:10,Vital Sign,
+,,,Allergy,,2025-05-02 11:32:30,Symptom Check,"['skin_rash', 'shivering']"
+,,,Allergy,,2025-05-02 11:33:08,Symptom Check,"['nodal_skin_eruptions', 'shivering']"

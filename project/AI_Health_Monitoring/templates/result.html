@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .container {
+            background-color: #f0f0f0;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        .alert {
+            color: red;
+            font-weight: bold;
+        }
+        .normal {
+            color: green;
+            font-weight: bold;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            padding: 10px 15px;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 5px;
+        }
+        a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Prediction Result</h2>
+        <p class="{{ 'alert' if 'Alert' in prediction or 'alert' in prediction else 'normal' }}">
+            {{ prediction }}
+        </p>
+        <a href="{{ url_for('dashboard') }}">⬅️ Back to Dashboard</a>
+        <br>
+        <a href="{{ url_for('view_history') }}">📜 View History</a>
+    </div>
+</body>
+</html>

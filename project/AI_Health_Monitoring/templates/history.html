@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View History</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .container {
+            background-color: #f0f0f0;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+            width: 80%;
+            margin: auto;
+        }
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        .alert {
+            color: red;
+            font-weight: bold;
+        }
+        .normal {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>History</h2>
+        
+        <!-- Display the history table -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Symptoms</th>
+                    <th>Heart Rate</th>
+                    <th>Oxygen Level</th>
+                    <th>Systolic</th>
+                    <th>Diastolic</th>
+                    <th>Prediction</th>
+                    <th>Timestamp</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for entry in history %}
+                <tr>
+                    <td>{{ entry['type'] }}</td>
+                    
+                    <!-- Display symptoms if it's a Symptom Check entry -->
+                    <td>{{ entry['symptoms'] | join(', ') if entry['type'] == 'Symptom Check' else 'N/A' }}</td>
+                    
+                    <!-- Display vital sign data if it's a Vital Sign entry -->
+                    <td>{{ entry['heart_rate'] if entry['type'] == 'Vital Sign' else 'N/A' }}</td>
+                    <td>{{ entry['oxygen_level'] if entry['type'] == 'Vital Sign' else 'N/A' }}</td>
+                    <td>{{ entry['systolic'] if entry['type'] == 'Vital Sign' else 'N/A' }}</td>
+                    <td>{{ entry['diastolic'] if entry['type'] == 'Vital Sign' else 'N/A' }}</td>
+
+                    <!-- Display prediction result with formatting -->
+                    <td class="{{ 'alert' if 'Alert' in entry['prediction'] else 'normal' }}">
+                        {{ entry['prediction'] }}
+                    </td>
+                    <td>{{ entry['timestamp'] }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <a href="{{ url_for('dashboard') }}">⬅️ Back to Dashboard</a>
+    </div>
+</body>
+</html>

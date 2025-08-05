@@ -1,0 +1,57 @@
+<!-- templates/dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        .button {
+            display: inline-block;
+            margin: 20px;
+            padding: 20px 40px;
+            font-size: 20px;
+            border: none;
+            border-radius: 10px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: #45a049;
+        }
+        .secondary-button {
+            background-color: #008CBA;
+        }
+        .secondary-button:hover {
+            background-color: #007bb5;
+        }
+        .logout-button {
+            background-color: #f44336;
+        }
+        .logout-button:hover {
+            background-color: #da190b;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome, {{ session['name'] }}!</h1>
+
+    <a href="{{ url_for('vital_input') }}" class="button">🩺 Vital Sign Input</a>
+    <a href="{{ url_for('symptom_input') }}" class="button secondary-button">🤒 Symptom Checker</a>
+    <a href="{{ url_for('view_history') }}" class="button">📜 View History</a>
+    <a href="{{ url_for('download_history') }}" class="button secondary-button">⬇️ Download History</a>
+    <a href="{{ url_for('logout') }}" class="button logout-button">🚪 Logout</a>
+
+</body>
+</html>

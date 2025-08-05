@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vital Sign Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            background: white;
+            margin: auto;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            margin-top: 25px;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Enter Vital Signs</h2>
+        <form action="{{ url_for('predict_vitals') }}" method="POST">
+            <label for="heart_rate">Heart Rate</label>
+            <input type="number" name="heart_rate" id="heart_rate" required>
+
+            <label for="oxygen_level">Oxygen Level (SpO2)</label>
+            <input type="number" name="oxygen_level" id="oxygen_level" required>
+
+            <label for="systolic">Systolic Pressure</label>
+            <input type="number" name="systolic" id="systolic" required>
+
+            <label for="diastolic">Diastolic Pressure</label>
+            <input type="number" name="diastolic" id="diastolic" required>
+
+            <button type="submit" class="btn">Predict</button>
+        </form>
+    </div>
+</body>
+</html>
